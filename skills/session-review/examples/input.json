@@ -1,0 +1,13 @@
+{
+  "schema": [
+    "id",
+    "issued_at",
+    "expires_at",
+    "subject"
+  ],
+  "used": [
+    "id",
+    "issued_at",
+    "expires_at"
+  ]
+}
